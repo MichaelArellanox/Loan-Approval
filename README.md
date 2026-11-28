@@ -8,3 +8,8 @@ My goal is to load, clean, and explore the loan data to determine which client g
 
 ## Code/Analysis :
 [Python Scripts](https://github.com/MichaelArellanox/Loan-Approval/blob/main/Project6.ipynb)
+
+## Tools Used:
+- Python
+- Jupyter Notebooks
+- Python libraries: matplotlib, seaborn, numpy, pandas
